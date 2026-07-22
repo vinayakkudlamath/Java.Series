@@ -13,11 +13,12 @@
     }
 } */
 
-    public class CharAtExample {
+    public class Strings {
     public static void main(String[] args) {
         String txt = "Find the character in this text";
 
-        System.out.println(txt.indexOf("this"));
+        System.out.println(txt.startsWith("F"));
+         System.out.println(txt.endsWith("t"));
     }
 } 
 
