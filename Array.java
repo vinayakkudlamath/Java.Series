@@ -1,7 +1,7 @@
 // Online Java Compiler
 // Use this editor to write, compile and run your Java code online
 
-class Main {
+class Array {
     public static void main(String[] args) {
         int nums[][]={{25,50,75,},{20,40,60},{10,20,30},{50,10,15}};
       int n=nums.length;
