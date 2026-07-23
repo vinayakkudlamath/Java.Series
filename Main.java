@@ -133,8 +133,8 @@ public class Main {
         display("Varun", 21);
     }
 } */
-
-public class Main {
+/* 
+   public class Main {
     import java.util.HashSet;
 
 
@@ -165,4 +165,21 @@ public class Main {
         System.out.println("After Removing Duplicates : " + removeDuplicates(str));
     
 }
+} */
+
+public class Main{
+    int name   ;
+    int age;
+    float salary;
+    public Main(int name, int age, float salary) {
+        this.name = name;
+        this.age = age;
+        this.salary = salary;
+    }
+    public static void main(String[] args) {
+        Main obj1 = new Main(1, 25, 50.567f);
+       
+        System.out.println("Object 1: Name: " + obj1.name + ", Age: " + obj1.age + ", Salary: " + obj1.salary);
+            }
+
 }
