@@ -177,7 +177,7 @@ public class Main{
         this.salary = salary;
     }
     public static void main(String[] args) {
-        Main obj1 = new Main(1, 25, 50.567f);
+        inheritance obj1 = new inheritance(1, 25, 50.567f);
        
         System.out.println("Object 1: Name: " + obj1.name + ", Age: " + obj1.age + ", Salary: " + obj1.salary);
             }
